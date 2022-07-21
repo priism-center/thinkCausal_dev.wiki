@@ -10,3 +10,7 @@ csvs and other files can be store in the /inst/extdata subdirectory. The files s
 Any data that is going to be read by JavaScript should be stored within the web application (i.e. the /www folder). See the `estimands` module for an example. 
 
 ## Storing markdowns
+
+## Creating d3 visualizations
+
+## Creating scrollytells
