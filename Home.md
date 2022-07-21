@@ -6,5 +6,7 @@ Welcome to the thinkCausal wiki.
 
 ## Application structure
 
+### The `store` object
+
 ## Directory structure
 
