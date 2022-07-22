@@ -22,43 +22,49 @@ We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencie
 
 ## Application structure
 
-.
-├── LICENSE
-├── README.md
-├── scratch/                  Scratch work
-├── screenshot.png
-├── _site/                    Static website that builds priism-center.github.io/thinkCausal_dev/
-├── student_work/             Store for student's work
-├── thinkCausal
-│   ├── app.R                 App for pushing to shinapps.io
-│   ├── DESCRIPTION
-│   ├── dev/                  Scripts for developing the app via the `golem` framework
-│   │   ├── 01_start.R
-│   │   ├── 02_dev.R
-│   │   ├── 03_deploy.R
-│   │   └── run_dev.R
-│   ├── inst/                 Content to build in the R package including the web application
-│   │   ├── app
-│   │   ├── extdata           Store for external data such as csvs
-│   │   ├── golem-config.yml
-│   │   ├── reproduce
-│   │   └── WORDLIST
-│   ├── LICENSE
-│   ├── LICENSE.md
-│   ├── man
-│   ├── NAMESPACE
-│   ├── R/                    All R functions and modules
-│   ├── renv
-│   ├── renv.lock
-│   ├── tests
-│   └── thinkCausal.Rproj
-└── writing/                  Store for various writing such as vignette prototyping
+The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://engineering-shiny.org/golem.html) opinionated framework. Each page is its own [Shiny module(https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
 
+...
 
+### golem
+
+...
 
 ### The `store` object
 
+Any data that needs to passed between the main server and modules or between modules should be saved to the `store` object. This is equivalent to ["stratégie du petit" in the Engineering Shiny book](https://engineering-shiny.org/structuring-project.html?q=petit#b.-the-strat%C3%A9gie-du-petit-r).
 
+### Directory structure
 
-## Directory structure
+    .
+    ├── LICENSE
+    ├── README.md
+    ├── scratch/                  Scratch work
+    ├── screenshot.png
+    ├── _site/                    Static website that builds priism-center.github.io/thinkCausal_dev/
+    ├── student_work/             Store for student's work
+    ├── thinkCausal
+    │   ├── app.R                 App for pushing to shinapps.io
+    │   ├── DESCRIPTION
+    │   ├── dev/                  Scripts for developing the app via the `golem` framework
+    │   │   ├── 01_start.R
+    │   │   ├── 02_dev.R
+    │   │   ├── 03_deploy.R
+    │   │   └── run_dev.R
+    │   ├── inst/                 Content to build in the R package including the web application
+    │   │   ├── app
+    │   │   ├── extdata           Store for external data such as csvs
+    │   │   ├── golem-config.yml
+    │   │   ├── reproduce
+    │   │   └── WORDLIST
+    │   ├── LICENSE
+    │   ├── LICENSE.md
+    │   ├── man
+    │   ├── NAMESPACE
+    │   ├── R/                    All R functions and modules
+    │   ├── renv
+    │   ├── renv.lock
+    │   ├── tests
+    │   └── thinkCausal.Rproj
+    └── writing/                  Store for various writing such as vignette prototyping
 
