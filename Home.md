@@ -24,7 +24,7 @@ Independent lessons should be written as [modules](https://shiny.rstudio.com/art
 
 ## Dependencies
 
-We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencies. You can use `renv::restore()` to install all the necessary packages. Please limit adding additional packages.
+We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencies. You can use `renv::restore()` to install all the necessary packages. Please limit adding additional packages. Do not add `thinkCausal` as a dependency even if `renv` suggests it.
 
 <br>
 
