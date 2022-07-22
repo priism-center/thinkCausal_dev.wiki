@@ -3,6 +3,8 @@
 - dev/02_dev.R
 - ...
 
+## Adding it the main application
+
 ## Adding a quiz
 
 ## Storing data 
