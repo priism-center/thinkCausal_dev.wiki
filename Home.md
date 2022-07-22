@@ -1,8 +1,12 @@
 # thinkCausal wiki
 
-Welcome to the thinkCausal wiki. 
+Welcome to the thinkCausal wiki. thinkCausal is federally funded project devoted to building scaffolded causal inference software implementing Bayesian Additive Regression Trees. You can find a live, beta version [here](https://apsta.shinyapps.io/thinkCausal/).
+
+If you would like to contribute, please seeing the [contributing guidelines](https://github.com/priism-center/thinkCausal_dev/blob/master/.github/CONTRIBUTING.md).
 
 ## Running the app locally
+
+Clone the repository to your machine use `git clone` in terminal. Run `renv::restore()` in R to download the dependencies. Run `/thinkCausal/dev/02_dev.R` script to launch the app.
 
 ## Code guidelines
 
@@ -18,7 +22,43 @@ We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencie
 
 ## Application structure
 
+.
+├── LICENSE
+├── README.md
+├── scratch/                  Scratch work
+├── screenshot.png
+├── _site/                    Static website that builds priism-center.github.io/thinkCausal_dev/
+├── student_work/             Store for student's work
+├── thinkCausal
+│   ├── app.R                 App for pushing to shinapps.io
+│   ├── DESCRIPTION
+│   ├── dev/                  Scripts for developing the app via the `golem` framework
+│   │   ├── 01_start.R
+│   │   ├── 02_dev.R
+│   │   ├── 03_deploy.R
+│   │   └── run_dev.R
+│   ├── inst/                 Content to build in the R package including the web application
+│   │   ├── app
+│   │   ├── extdata           Store for external data such as csvs
+│   │   ├── golem-config.yml
+│   │   ├── reproduce
+│   │   └── WORDLIST
+│   ├── LICENSE
+│   ├── LICENSE.md
+│   ├── man
+│   ├── NAMESPACE
+│   ├── R/                    All R functions and modules
+│   ├── renv
+│   ├── renv.lock
+│   ├── tests
+│   └── thinkCausal.Rproj
+└── writing/                  Store for various writing such as vignette prototyping
+
+
+
 ### The `store` object
+
+
 
 ## Directory structure
 
