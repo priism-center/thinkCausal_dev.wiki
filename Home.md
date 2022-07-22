@@ -4,9 +4,13 @@ Welcome to the thinkCausal wiki. thinkCausal is federally funded project devoted
 
 If you would like to contribute, please seeing the [contributing guidelines](https://github.com/priism-center/thinkCausal_dev/blob/master/.github/CONTRIBUTING.md).
 
+<br>
+
 ## Running the app locally
 
 Clone the repository to your machine use `git clone` in terminal. Run `renv::restore()` in R to download the dependencies. Run `/thinkCausal/dev/02_dev.R` script to launch the app.
+
+<br>
 
 ## Code guidelines
 
@@ -16,21 +20,22 @@ We use [`roxygen2`](https://roxygen2.r-lib.org/) for documenting functions and [
 
 Independent lessons should be written as [modules](https://shiny.rstudio.com/articles/modules.html). See the [wiki](https://github.com/priism-center/thinkCausal_dev/wiki/Creating-a-new-learning-module) for details.
 
+<br>
+
 ## Dependencies
 
 We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencies. You can use `renv::restore()` to install all the necessary packages. Please limit adding additional packages.
+
+<br>
 
 ## Application structure
 
 The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://engineering-shiny.org/golem.html) opinionated framework. Each page is its own [Shiny module(https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
 
-...
-
 ### golem
 
 the `golem` dev commands
 
-...
 
 ### The `store` object
 
