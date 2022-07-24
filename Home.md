@@ -6,9 +6,15 @@ If you would like to contribute, please seeing the [contributing guidelines](htt
 
 <br>
 
-## Running the app locally
+## Running the app in a local developer environment
 
-Clone the repository to your machine use `git clone` in terminal. Run `renv::restore()` in R to download the dependencies. Run `/thinkCausal/dev/02_dev.R` script to launch the app.
+Clone the repository to your machine use `git clone` in terminal. Run `renv::restore()` in R to download the dependencies. Run `/thinkCausal/dev/run_dev.R` script to launch the app.
+
+To instead install the latest code as a package, use: 
+```
+remotes::install_github('priism-center/thinkCausal_dev', subdir = 'thinkCausal')
+thinkCausal::run_app()
+```
 
 <br>
 
