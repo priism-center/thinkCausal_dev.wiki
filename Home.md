@@ -30,7 +30,7 @@ We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencie
 
 ## Application structure
 
-The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://engineering-shiny.org/golem.html) opinionated framework. Each page is its own [Shiny module(https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
+The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://engineering-shiny.org/golem.html) opinionated framework. Each page is its own [Shiny module](https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
 
 ### golem
 
