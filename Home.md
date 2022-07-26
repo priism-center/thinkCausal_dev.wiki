@@ -47,6 +47,13 @@ the `golem` dev commands
 
 Any data that needs to passed between the main server and modules or between modules should be saved to the `store` object. This is equivalent to ["stratégie du petit" in the Engineering Shiny book](https://engineering-shiny.org/structuring-project.html?q=petit#b.-the-strat%C3%A9gie-du-petit-r).
 
+### Repo structure
+
+**master branch** - Production branch that is deployed automatically to shinyapps.io  
+**dev branch** - Primary developer branch  
+**gh-pages branch** - Automatically created branch from the /_site folder that builds to a static website  
+**{other} branch** - Unique branches for new features or individual developer work  
+
 ### Directory structure
 
     .
