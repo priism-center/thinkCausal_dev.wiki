@@ -40,7 +40,7 @@ The application is built on [R Shiny](https://mastering-shiny.org/index.html) an
 
 ### golem
 
-the `golem` dev commands
+{ the `golem` dev commands }
 
 
 ### The `store` object
