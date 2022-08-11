@@ -50,7 +50,7 @@ Any data that needs to passed between the main server and modules or between mod
 ### Repo structure
 
 **master branch** - Production branch. Is deployed on push/pull to apsta.shinyapps.io/thinkCausal  
-**dev branch** - Primary developer branch. Is deployed on push to apsta.shinyapps.io/thinkCausal-dev
+**dev branch** - Primary developer branch. Is deployed on push to apsta.shinyapps.io/thinkCausal-dev  
 **gh-pages branch** - Automatically created branch from the /_site folder that builds to a static website  
 **{other} branch** - Unique branches for new features or individual developer work  
 
