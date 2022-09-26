@@ -26,8 +26,11 @@ The article's text content should be stored in markdowns and saved within the `w
 
 ## Creating scrollytells
 
-{TODO}
+scrollytells can be created using R or using JavaScript. For most use cases, the R implementation is the simplest and easiest to manage. The test module `R/mod_learn_scrolly_example.R` contains an example of the R implementation. The underlying R functions are in `R/fct_scrollytell.R` and rely on a JavaScript script in `/www/js/scrollytell.js` and CSS file in `/www/css/scrollytell.css`.
 
-## Creating d3 visualizations
+The JavaScript method is much complex but allows for D3.js visualizations instead of R generated .png plots.
+{TODO: JS scrollytell} 
+
+## Creating D3 visualizations
 
 {TODO}
