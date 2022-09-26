@@ -1,6 +1,6 @@
 # thinkCausal wiki
 
-Welcome to the thinkCausal wiki. thinkCausal is federally funded project devoted to building scaffolded causal inference software implementing Bayesian Additive Regression Trees. You can find a live, beta version [here](https://apsta.shinyapps.io/thinkCausal/).
+Welcome to the thinkCausal wiki. thinkCausal is federally funded project devoted to building scaffolded causal inference software implementing Bayesian Additive Regression Trees. You can find a live, beta version [here](https://apsta.shinyapps.io/thinkCausal/) and a live version of the development branch [here](https://apsta.shinyapps.io/thinkCausal-dev/).
 
 If you would like to contribute, please seeing the [contributing guidelines](https://github.com/priism-center/thinkCausal_dev/blob/master/.github/CONTRIBUTING.md).
 
