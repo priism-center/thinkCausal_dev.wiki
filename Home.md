@@ -36,12 +36,13 @@ We use [`renv`](https://rstudio.github.io/renv/index.html) to manage dependencie
 
 ## Application structure
 
-The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://engineering-shiny.org/golem.html) opinionated framework. Each page is its own [Shiny module](https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
+The application is built on [R Shiny](https://mastering-shiny.org/index.html) and uses the [`golem`](https://thinkr-open.github.io/golem/) opinionated framework. Each page is its own [Shiny module](https://mastering-shiny.org/scaling-modules.html) which enables it to have its own namespace. 
 
 ### golem
 
-{ the `golem` dev commands }
+It is encouraged to read the [`golem site`](https://thinkr-open.github.io/golem/) and the [Engineering Shiny](https://engineering-shiny.org/golem.html) book to understand the framework. `golem` is an opinionated framework that builds shiny apps as R packages. Structuring your code as modules are highly encouraged. 
 
+At a minimum, be familiar with the `thinkCausal/dev/02_dev.R` script and `thinkCausal/dev/run_dev.R`. The former keeps a record of adding new modules, tests, functions, etc. The latter should be sourced when running the app for development purposes.
 
 ### The `store` object
 
