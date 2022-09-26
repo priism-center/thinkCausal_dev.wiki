@@ -9,3 +9,5 @@ You can manually deploy to shinyapps.io by either manually triggering this workf
 
 
 ## Local package
+
+The Shiny application be bundled as a tarball and distributed as a R package. Run `devtools::build()` to create the tarball.
