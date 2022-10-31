@@ -48,11 +48,11 @@ At a minimum, be familiar with the `thinkCausal/dev/02_dev.R` script and `thinkC
 
 Any data that needs to passed between the main server and modules or between modules should be saved to the `store` object. This is equivalent to ["stratégie du petit" in the Engineering Shiny book](https://engineering-shiny.org/structuring-project.html?q=petit#b.-the-strat%C3%A9gie-du-petit-r).
 
-### Repo structure
+### Branching model
 
 **master branch** - Production branch. Is deployed on push/pull to apsta.shinyapps.io/thinkCausal  
 **dev branch** - Primary developer branch. Is deployed on push to apsta.shinyapps.io/thinkCausal-dev  
-**gh-pages branch** - Automatically created branch from the /_site folder that builds to a static website  
+**gh-pages branch** - Automatically created branch from the /_site@master folder that builds to a static website  
 **{other} branch** - Unique branches for new features or individual developer work  
 
 ### Directory structure
