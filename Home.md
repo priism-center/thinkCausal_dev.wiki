@@ -55,6 +55,8 @@ Any data that needs to passed between the main server and modules or between mod
 **gh-pages branch** - Automatically created branch from the /_site@master folder that builds to a static website  
 **{other} branch** - Unique branches for new features or individual developer work  
 
+When adding a new feature, it is recommended to create your own branch and then PR into the dev. This will deploy the app to [apsta.shinyapps.io/thinkCausal-dev/](apsta.shinyapps.io/thinkCausal-dev/) for testing. Then PR from dev into master. For small fixes, working directly off the dev branch is recommended.
+
 ### Directory structure
 
     .
