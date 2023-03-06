@@ -10,6 +10,7 @@ Learning modules should be structured as Shiny modules and follow the `golem` fr
 * `app_ui.R`: Add code in two places. Follow the pattern in the dashboard body [here](https://github.com/priism-center/thinkCausal_dev/blob/8d121973c62cdfa68bc078bcf06650bbf765a8f8/thinkCausal/R/app_ui.R#L44) and dashboard sidebar [here](https://github.com/priism-center/thinkCausal_dev/blob/8d121973c62cdfa68bc078bcf06650bbf765a8f8/thinkCausal/R/app_ui.R#L138)
 * `app_server.R`: Add code in the server following the pattern [here](https://github.com/priism-center/thinkCausal_dev/blob/master/thinkCausal/R/app_server.R#L42)
 * Store the module ID in the module_ids object established in the `R/utils_global.R` file
+* `model_learn.R`: Add a new `bs4Dash::box` and selector in the [landing page](https://github.com/priism-center/thinkCausal_dev/blob/8d121973c62cdfa68bc078bcf06650bbf765a8f8/thinkCausal/R/mod_learn.R) UI and server
 
 ## Adding a quiz
 
